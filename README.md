@@ -1,8 +1,13 @@
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="Documentation/logos/shirudo-horizontal-for-dark-back.png">
   <img src="Documentation/logos/shirudo-horizontal-for-light-back.png" width="350" alt="shirudo">
 </picture>
-<br/><br/>
+<br/>
+<a href="https://shirudo.dev">website</a> ·
+<a href="https://docs.shirudo.dev">docs</a> ·
+<a href="https://shirudo.zulipchat.com">chat</a>
+</p>
 
 shirudo is a BPF-based security platform for Linux. After boot-time
 initialization, it restricts BPF program loads from userspace to signed
@@ -127,10 +132,10 @@ Every package comes with a Software Bill of Materials (SBOM) in
 [![Proofs](https://github.com/shirudo-dev/shirudo/actions/workflows/proofs.yml/badge.svg?branch=main)](https://github.com/shirudo-dev/shirudo/actions/workflows/proofs.yml)
 [![CodeQL](https://github.com/shirudo-dev/shirudo/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/shirudo-dev/shirudo/actions/workflows/codeql.yml)
 [![Documentation](https://github.com/shirudo-dev/shirudo/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/shirudo-dev/shirudo/actions/workflows/docs.yml)<br/>
-[![Coverage Status](https://coveralls.io/repos/github/shirudo-dev/shirudo/badge.svg?branch=main)](https://coveralls.io/github/shirudo-dev/shirudo?branch=main)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/33401/badge.svg)](https://scan.coverity.com/projects/shirudo-dev-shirudo)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17035/badge)](https://www.bestpractices.dev/projects/17035)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/shirudo-dev/shirudo/badge)](https://scorecard.dev/viewer/?uri=github.com/shirudo-dev/shirudo)
+[![Zulip](https://img.shields.io/badge/zulip-join_chat-brightgreen.svg)](https://shirudo.zulipchat.com)
 
 ## License
 
